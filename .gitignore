@@ -1,0 +1,20 @@
+# Julia
+/Manifest.toml
+**/Manifest.toml
+/deps/deps.jl
+*.jl.cov
+*.jl.*.cov
+*.jl.mem
+/docs/build/
+.DS_Store
+
+# experiment outputs
+**/results/
+**/scratch/
+
+# experiment transients: fetched third-party cases and run logs
+experiments/**/pglib_*.m
+experiments/**/*.log
+
+# Python
+__pycache__/
