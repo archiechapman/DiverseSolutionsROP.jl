@@ -12,13 +12,34 @@ de-energised.
 
 ```sh
 cd experiments/aupec2026
-curl -O https://raw.githubusercontent.com/power-grid-lib/pglib-opf/v23.07/pglib_opf_case118_ieee.m
-julia --project=. -e 'using Pkg; Pkg.instantiate()'
 ```
 
-Use the v23.07 tag, not `master`. The results were produced against that file
-(md5 `411eccb351fb9b58f16b245a07dbdd97`). Outputs go to `results/`, and figure scripts read
+### Download the PGLib instance
+
+This example uses `pglib_opf_case14_ieee` from [PGLib-OPF](https://github.com/power-grid-lib/pglib-opf), release v23.07.
+Run the command for your system from the folder where you want to save the file.
+
+#### Windows (PowerShell)
+
+```powershell
+curl.exe -L -f -o pglib_opf_case14_ieee.m https://raw.githubusercontent.com/power-grid-lib/pglib-opf/v23.07/pglib_opf_case14_ieee.m
+```
+
+#### macOS and Linux
+
+```bash
+curl -L -f -o pglib_opf_case14_ieee.m https://raw.githubusercontent.com/power-grid-lib/pglib-opf/v23.07/pglib_opf_case14_ieee.m
+```
+
+
+#### instantiate
+
+```sh
+julia --project=. -e 'using Pkg; Pkg.instantiate()'
+```
+Use the v23.07 tag, not `master`. The results were produced against that file (md5 `411eccb351fb9b58f16b245a07dbdd97`). Outputs go to `results/`, and figure scripts read
 from there.
+
 
 ## What produces what
 
